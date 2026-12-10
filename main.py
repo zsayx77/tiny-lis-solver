@@ -4,7 +4,7 @@ g=next
 f=os.listdir('/input')[0]
 d=map(int,open('/input/'+f).read().split())
 o=open(f'/output/{f[:-2]}out','w')
-for _ in' '*g(d):
+for _ in'x'*g(d):
  t=[]
- for _ in' '*g(d):x=g(d);t[(j:=bisect_left(t,x)):j+1]=x,
+ for _ in' '*g(d):j=bisect_left(t,x:=g(d));t[j:j+1]=x,
  print(len(t),file=o)
